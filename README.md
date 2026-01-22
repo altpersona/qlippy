@@ -1,0 +1,2 @@
+# qlippy
+replacement desktop assistant 
